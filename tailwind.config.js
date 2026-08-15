@@ -5,6 +5,7 @@ export default {
     extend: {
       colors: {
         ink: {
+          50: '#f4f6fb',
           950: '#05070d',
           900: '#090d16',
           850: '#0c111c',
